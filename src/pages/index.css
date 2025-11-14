@@ -339,14 +339,13 @@ body {
     }
 }
 
-/* ---- Estilo refinado para o cartão 'Outras formas' ---- */
 .rede-card .outras-formas {
-    background: transparent; /* removido fundo branco conforme solicitado */
+    background: transparent; 
     border-radius: 12px;
-    padding: 20px 22px; /* card um pouco maior */
+    padding: 20px 22px; 
     box-shadow: none;
     border: none;
-    min-height: 220px; /* aumenta visualmente o cartão */
+    min-height: 220px; 
 }
 .rede-card .outras-header h5 {
     font-size: 1.05rem;
@@ -387,5 +386,4 @@ body {
     .rede-card .outras-item { gap: 0.6rem; }
 }
 
-/* smaller adjustments to keep harmony with surrounding layout */
 .rede-card { background: transparent; }
