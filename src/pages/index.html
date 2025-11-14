@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#inicio">Meu Portfólio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section id="inicio" class="py-5 bg-primary text-white text-center">
+        <div class="container">
+            <img src="/src/assets/minha-foto.jpg" alt="Minha Foto" class="rounded-circle mb-4" width="220" height="220">
+            <h1 class="mb-3">Bem-vindo ao Meu Portfólio</h1>
+            <p class="lead mb-4">Desenvolvedor em criação de soluções web</p>
+            <a href="#projetos" class="btn btn-light btn-lg">Ver Projetos</a>
+        </div>
+    </section>
+    <section id="sobre" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="mb-5 text-center text-primary fw-bold">Sobre Mim</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card-sobre">
+                        <h5 class="icon-title">👨‍💻 Quem Sou</h5>
+                        <p>Sou um desenvolvedor web apaixonado por criar soluções práticas, eficientes e com excelente experiência do usuário. Trabalho para entregar projetos de qualidade que fazem diferença.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card-sobre">
+                        <h5 class="icon-title">⚡ Habilidades</h5>
+                        <p>HTML5, CSS3, JavaScript, Bootstrap, React, Git, Responsivo, UX/UI, E muito mais...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="projetos" class="py-5">
+        <div class="container">
+            <h2 class="mb-5 text-center">Meus Projetos</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card projeto-card">
+                        <img src="/src/assets/projeto-1.svg" class="card-img-top projeto-img" alt="Projeto 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Projeto 1</h5>
+                            <p class="card-text">Aplicação web responsiva e moderna com as melhores práticas de desenvolvimento.</p>
+                            <a href="#" class="btn btn-primary btn-sm">Ver Projeto</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card projeto-card">
+                        <img src="/src/assets/projeto-2.svg" class="card-img-top projeto-img" alt="Projeto 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Projeto 2</h5>
+                            <p class="card-text">App mobile desenvolvido com tecnologias modernas e interface intuitiva para usuários.</p>
+                            <a href="#" class="btn btn-primary btn-sm">Ver Projeto</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card projeto-card">
+                        <img src="/src/assets/projeto-3.svg" class="card-img-top projeto-img" alt="Projeto 3">
+                        <div class="card-body">
+                            <h5 class="card-title">Projeto 3</h5>
+                            <p class="card-text">Dashboard interativo com gráficos e análise de dados em tempo real.</p>
+                            <a href="#" class="btn btn-primary btn-sm">Ver Projeto</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contato" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="mb-5 text-center text-primary fw-bold">Contato</h2>
+            <div class="row g-4 align-items-stretch">
+                <div class="col-lg-7">
+                    <div class="card shadow-lg contato-card h-100">
+                        <div class="card-body p-5">
+                            <p class="text-center text-muted mb-4">Preencha o formulário abaixo e entrarei em contato em breve!</p>
+                            <form>
+                                <div class="mb-4">
+                                    <label for="nome" class="form-label fw-bold">Nome Completo</label>
+                                    <input tpe="text" class="form-control form-control-lg" id="nome" placeholder="Seu nome" required>
+                                </div>
+                                <div class="mb-4">
+                                    <label for="email" class="form-label fw-bold">Email</label>
+                                    <input type="email" class="form-control form-control-lg" id="email" placeholder="seu.email@exemplo.com" required>
+                                </div>
+                                <div class="mb-4">
+                                    <label for="assunto" class="form-label fw-bold">Assunto</label>
+                                    <input type="text" class="form-control form-control-lg" id="assunto" placeholder="Assunto da mensagem" required>
+                                </div>
+                                <div class="mb-4">
+                                    <label for="mensagem" class="form-label fw-bold">Mensagem</label>
+                                    <textarea class="form-control form-control-lg" id="mensagem" rows="6" placeholder="Digite sua mensagem aqui..." required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-lg w-100 fw-bold">
+                                    <i class="fas fa-paper-plane me-2"></i>Enviar Mensagem
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="rede-card-wrapper">
+                        <div class="rede-card">
+                            <div class="outras-header d-flex align-items-center">
+                                <h5 class="mb-0">Outras formas</h5>
+                            </div>
+
+                            <ul class="list-unstyled outras-list mb-0 mt-3">
+                                <li class="outras-item">
+                                    <span class="outras-icon"><i class="fas fa-envelope"></i></span>
+                                    <div class="outras-content">
+                                        <small class="text-muted outras-label">E-mail</small>
+                                        <a class="outras-value" href="mailto:heitor.perci@gmail.com">heitor.perci@gmail.com</a>
+                                    </div>
+                                </li>
+
+                                <li class="outras-item">
+                                    <span class="outras-icon"><i class="fas fa-map-marker-alt"></i></span>
+                                    <div class="outras-content">
+                                        <small class="text-muted outras-label">Local</small>
+                                        <span class="outras-value">São-Paulo</span>
+                                    </div>
+                                </li>
+
+                                <li class="outras-item">
+                                    <span class="outras-icon"><i class="fas fa-link"></i></span>
+                                    <div class="outras-content">
+                                        <small class="text-muted outras-label">GitHub / LinkedIn</small>
+                                        <div>
+                                            <a class="outras-value me-2" href="https://github.com/Heitor-Guimaraes" target="_blank" rel="noopener">GitHub</a>
+                                            <span class="text-muted">/</span>
+                                            <a class="outras-value ms-2" href="https://www.linkedin.com/in/heitor-guimaraes-111629306/" target="_blank" rel="noopener">LinkedIn</a>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </section>
+    <footer class="bg-dark text-white py-3 text-center">
+        <p class="mb-0">&copy; 2025 Meu Portfólio</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
